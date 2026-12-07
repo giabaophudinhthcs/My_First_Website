@@ -1,0 +1,4 @@
+baseURL = 'https://example.org/'
+locale = 'vi-vn'
+title = 'My First Website'
+theme = 'ananke'

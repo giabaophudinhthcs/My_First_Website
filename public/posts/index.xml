@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Posts on My First Website</title>
+		<link>https://example.org/posts/</link>
+		<description>Recent content in Posts on My First Website</description>
+		<generator>Hugo</generator>
+		<language>vi-vn</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 07 Dec 2026 05:13:25 +0700</lastBuildDate>
+		
+			<atom:link href="https://example.org/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>My First Post</title>
+				<link>https://example.org/posts/my-first-post/</link>
+				<pubDate>Mon, 07 Dec 2026 05:13:25 +0700</pubDate>
+				<guid>https://example.org/posts/my-first-post/</guid>
+				<description>&lt;h2 id=&#34;hello-hugaygo&#34;&gt;Hello Hu(gay)go&lt;/h2&gt;&#xA;&lt;p&gt;Hello World!&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
